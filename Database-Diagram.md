@@ -1,1 +1,1 @@
-![](http://vk.com/doc152405692_437381403?hash=ced17088dca7013829&dl=28b138344351a47730)
+![](http://cs610528.vk.me/u152405692/docs/1b3a1e0df1a7/DBBookingsDiagram.jpg?extra=L5p0teoNKy1FAgEQM8PeAUwyq8F_kCcc1A5mP8NAHAEZbCG5YHkhaZ3oY1R6_lgSdsZomIU8xKGnwBD70QA5qhh4Yp9aMrkam85xO3sXdp8N7frDh6OkpBhfLuFY8iIXSTemH_F9-ICI)
