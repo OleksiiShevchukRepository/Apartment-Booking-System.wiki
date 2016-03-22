@@ -7,10 +7,11 @@ Open App.config file and add block `<connectionStrings> </connectionStrings>`  b
       `<add name="DBBookings" connectionString="Server=myServerName;Database=DBBookings;`
     `User Id=myUsername;Password=myPassword;"/>`
     `</connectionStrings>`
-myServerName – name of your server;
-myUsername - Sql Server login for Sql Authentification;
-myPassword – Sql Server password for Sql Authentification.
-**3. Login in application.**
+`myServerName` – name of your server;
+`myUsername` - Sql Server login for Sql Authentification;
+`myPassword` – Sql Server password for Sql Authentification.
+
+**3.Login in application.**
 To log in use next accounts:
 
 | Login        | Password      |
