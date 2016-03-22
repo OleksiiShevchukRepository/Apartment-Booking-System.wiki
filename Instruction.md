@@ -6,7 +6,7 @@ In order to create DBBookings database run Microsoft SQL Server,  create 3 new q
 Open App.config file and add block `<connectionStrings> </connectionStrings>`  between `<configuration>` and `</configuration>` strings. Connection string has to be described as:
 
     <connectionStrings>
-      <add name="DBBookings"connectionString="Server=myServerName;Database=DBBookings;
+      <add name="DBBookings" connectionString="Server=myServerName;Database=DBBookings;
        User Id=myUsername;Password=myPassword;"/>
     </connectionStrings>
 
@@ -18,7 +18,7 @@ Open App.config file and add block `<connectionStrings> </connectionStrings>`  b
 
 If you use Windows Authentification, insert this connection string:
 
-`<add name="DBBookings" connectionString="Data Source=(local)\SQLEXPRESS; Initial Catalog=DBBookings; Integrated Security=True; Pooling=False"/>`
+`<add name="DBBookings" connectionString="Data Source=(local)\SQLEXPRESS;Initial Catalog=DBBookings;Integrated Security=True;Pooling=False"/>`
 
 **3.Login in application.**
 To log in use next accounts:
