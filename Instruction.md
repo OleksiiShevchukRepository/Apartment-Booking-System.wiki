@@ -15,6 +15,10 @@ Open App.config file and add block `<connectionStrings> </connectionStrings>`  b
 
 `myPassword` – Sql Server password for Sql Authentification.
 
+If you use Windows Authentification, insert this connection string:
+
+`<add name="DBBookings" connectionString="Data Source=(local)\SQLEXPRESS; Initial Catalog=DBBookings; Integrated Security=True; Pooling=False"/>`
+
 **3.Login in application.**
 To log in use next accounts:
 
