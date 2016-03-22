@@ -1,1 +1,1 @@
-![](file:///E:/epam/PersonalTask/Diagrams/DBBookingsDiagram.jpg)
+![](http://vk.com/doc152405692_437381403?hash=ced17088dca7013829&dl=28b138344351a47730)
