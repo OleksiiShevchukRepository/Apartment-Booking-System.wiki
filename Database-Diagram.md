@@ -1,0 +1,1 @@
+![](file:///E:/epam/PersonalTask/Diagrams/DBBookingsDiagram.jpg)
