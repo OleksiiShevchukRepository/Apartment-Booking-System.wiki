@@ -6,8 +6,8 @@ In order to create DBBookings database run Microsoft SQL Server,  create 3 new q
 Open App.config file and add block `<connectionStrings> </connectionStrings>`  between `<configuration>` and `</configuration>` strings. Connection string has to be described as:
 
     <connectionStrings>
-      <add name="DBBookings" connectionString="Server=myServerName;Database=DBBookings;
-    User Id=myUsername;Password=myPassword;"/>
+      <add name="DBBookings"connectionString="Server=myServerName;Database=DBBookings;
+       User Id=myUsername;Password=myPassword;"/>
     </connectionStrings>
 
 `myServerName` – name of your server;
