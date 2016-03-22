@@ -1,4 +1,4 @@
-## **How to run Apartment Booking application
+##How to run Apartment Booking application
 **1. Create the database DBBookings.**
 In order to create DBBookings database run Microsoft SQL Server,  create 3 new queries and copy all content from create.sql, insert.sql, procs.sql files which are defined in ApartmentBooking.Database solution. Run all queries in the following way: 1 - create.sql, 2 - insert.sql, 3 - procs.sql. In order to delete database create new sql query in SqlServer, copy all content from delete.sql (ApartmentBooking.Database solution) and run query.
 **2. Connect to DBBookings.** 
